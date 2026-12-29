@@ -4,12 +4,12 @@
 
 By **Md Esrafil Hossen**, Cybersecurity Researcher.
 
-A visual, practical and researcher level book on TCP, UDP, DNS, DHCP, NAT, IPv6 and AI integrated networking security. First Edition, Updated December 2026. 212 pages.
+A visual, practical and researcher level book on TCP, UDP, DNS, DHCP, NAT, IPv6 and AI integrated networking security. First Edition, Updated December 2026. 225 pages.
 
 ## Read the book
 
-- [Download the PDF](book-v4-final.pdf)
-- [Read the Markdown edition](book-v4-final.md)
+- [Download the PDF](book-v6.pdf)
+- [Read the Markdown edition](book-v6.md)
 
 ## What is inside
 
